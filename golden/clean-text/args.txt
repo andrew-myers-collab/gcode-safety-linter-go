@@ -1,0 +1,4 @@
+check
+golden/inputs/clean.nc
+--profile
+golden/inputs/demo_mill.profile

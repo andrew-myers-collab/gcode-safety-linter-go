@@ -1,0 +1,3 @@
+GC100
+unknown key 'spindle_max'
+x_min >= x_max

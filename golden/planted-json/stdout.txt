@@ -1,0 +1,17 @@
+{"file":"golden/inputs/planted.nc","profile":"golden/inputs/demo_mill.profile","findings":[
+  {"id":"GC011","severity":"error","line":10,"message":"G1/G2/G3 move with F unset or F = 0"},
+  {"id":"GC010","severity":"error","line":11,"message":"feed 8000.000 is above max_feed 5000.000"},
+  {"id":"GC012","severity":"error","line":13,"message":"spindle speed S15000 is above max_spindle 12000"},
+  {"id":"GC014","severity":"error","line":16,"message":"G1/G2/G3 move with the spindle off"},
+  {"id":"GC020","severity":"error","line":19,"message":"rapid move in XY below safe Z (Z=2.000 < 5.000)"},
+  {"id":"GC021","severity":"warning","line":20,"message":"rapid move ends below safe Z (Z=-3.000 < 5.000)"},
+  {"id":"GC030","severity":"error","line":22,"message":"X=600.000 is outside the envelope 0.000 to 500.000"},
+  {"id":"GC061","severity":"error","line":25,"message":"arc start radius 5.000 and end radius 15.000 differ"},
+  {"id":"GC062","severity":"error","line":26,"message":"R arc chord 20.000 is longer than 2|R| = 10.000"},
+  {"id":"GC041","severity":"warning","line":30,"message":"cutter compensation G41/G42 still active at M6"},
+  {"id":"GC042","severity":"warning","line":35,"message":"canned cycle still active before G0 (no G80)"},
+  {"id":"GC043","severity":"warning","line":37,"message":"M6 with the spindle on (no M5 before it)"},
+  {"id":"GC045","severity":"error","line":38,"message":"tool T25 is outside the tool range 1-20"},
+  {"id":"GC090","severity":"info","line":39,"message":"macro variable (#) is not supported; envelope checks may be wrong from this line on"},
+  {"id":"GC040","severity":"warning","line":40,"message":"no M2 or M30 at the end of the program"}
+],"counts":{"error":9,"warning":5,"info":1}}

@@ -1,0 +1,10 @@
+GC011 error    line 10  G1/G2/G3 move with F unset or F = 0
+GC010 error    line 11  feed 8000.000 is above max_feed 5000.000
+GC012 error    line 13  spindle speed S15000 is above max_spindle 12000
+GC014 error    line 16  G1/G2/G3 move with the spindle off
+GC020 error    line 19  rapid move in XY below safe Z (Z=2.000 < 5.000)
+GC030 error    line 22  X=600.000 is outside the envelope 0.000 to 500.000
+GC061 error    line 25  arc start radius 5.000 and end radius 15.000 differ
+GC062 error    line 26  R arc chord 20.000 is longer than 2|R| = 10.000
+GC045 error    line 38  tool T25 is outside the tool range 1-20
+9 finding(s): 9 error(s), 0 warning(s), 0 info

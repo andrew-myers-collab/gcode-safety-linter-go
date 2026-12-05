@@ -1,0 +1,7 @@
+# Build output
+/gclint
+/gclint.exe
+*.exe
+*.test
+*.out
+demo-output.txt

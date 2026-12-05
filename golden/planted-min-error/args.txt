@@ -1,0 +1,6 @@
+check
+golden/inputs/planted.nc
+--profile
+golden/inputs/demo_mill.profile
+--min-severity
+error
