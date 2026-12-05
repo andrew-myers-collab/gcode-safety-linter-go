@@ -1,5 +1,7 @@
 # gclint (Go): G-code safety linter
 
+[![ci](https://github.com/andrew-myers-collab/gcode-safety-linter-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/gcode-safety-linter-go/actions/workflows/ci.yml)
+
 ## Problem
 
 A CNC program can have errors that operators often find only at the machine:
